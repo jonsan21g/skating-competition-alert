@@ -7,9 +7,9 @@
     "venue": "Rødovre",
     "price": "1 kr.",
     "status": "Åben",
-    "spots_taken": 101,
+    "spots_taken": 102,
     "spots_max": 500,
-    "spots_available": 399,
+    "spots_available": 398,
     "is_open": true,
     "is_sold_out": false,
     "is_closed": false,
@@ -33,7 +33,7 @@
     ],
     "registration_url": "https://dsu.klub-modul.dk/cms/ProfileEventEnrollment.aspx?EventID=98",
     "participants_url": "https://dsu.klub-modul.dk/cms/EventShowParticipants.aspx?EventID=98",
-    "last_seen": "2026-11-28T23:37:50.611652"
+    "last_seen": "2026-11-29T14:09:57.844821"
   },
   "dsu_cal_flyver_cup": {
     "event_id": "dsu_cal_flyver_cup",
@@ -52,7 +52,7 @@
     "categories": [],
     "registration_url": "https://www.danskate.dk/event/flyver-cup/",
     "participants_url": "",
-    "last_seen": "2026-11-28T23:37:52.197023"
+    "last_seen": "2026-11-29T14:09:59.311936"
   },
   "dsu_cal_pingvin_cup": {
     "event_id": "dsu_cal_pingvin_cup",
@@ -71,7 +71,7 @@
     "categories": [],
     "registration_url": "https://www.danskate.dk/event/pingvin-cup-2/",
     "participants_url": "",
-    "last_seen": "2026-11-28T23:37:52.197380"
+    "last_seen": "2026-11-29T14:09:59.312189"
   },
   "hiku_814": {
     "event_id": "hiku_814",
@@ -92,13 +92,13 @@
     ],
     "registration_url": "https://hiku.dk/cms/ProfileEventEnrollment.aspx?EventID=814",
     "participants_url": "https://hiku.dk/cms/EventShowParticipants.aspx?EventID=814",
-    "last_seen": "2026-11-28T23:37:52.763351"
+    "last_seen": "2026-11-29T14:09:59.903430"
   },
   "hiku_817": {
     "event_id": "hiku_817",
-    "title": "Waiting List Entry Registration – Isblomsten 2027",
+    "title": "Practice Sessions & Competition Merchandise – Isblomsten 2027",
     "dates": "29.01.2027-31.01.2027",
-    "deadline": "29.11.2026",
+    "deadline": "31.12.2026",
     "venue": "Herlev Skating Arena",
     "price": "0 kr.",
     "status": "Åben",
@@ -109,12 +109,6 @@
     "is_sold_out": false,
     "is_closed": false,
     "categories": [
-      "ISU Novice A1",
-      "Junior A2",
-      "Junior B1",
-      "Novice B1",
-      "Springs B1",
-      "Novice B2",
       "PRACTICE A1 (Fri. Main SP+ Sun. Rink 2 FP)",
       "PRACTICE A1 - (Sunday only single booking FP)",
       "PRACTICE for A2 - Friday (Main or Rink 2, TBA)",
@@ -125,7 +119,7 @@
     ],
     "registration_url": "https://hiku.dk/cms/ProfileEventEnrollment.aspx?EventID=817",
     "participants_url": "https://hiku.dk/cms/EventShowParticipants.aspx?EventID=817",
-    "last_seen": "2026-11-28T23:37:52.763366"
+    "last_seen": "2026-11-29T14:09:59.903444"
   },
   "hiku_811": {
     "event_id": "hiku_811",
@@ -154,6 +148,27 @@
     ],
     "registration_url": "https://hiku.dk/cms/ProfileEventEnrollment.aspx?EventID=811",
     "participants_url": "https://hiku.dk/cms/EventShowParticipants.aspx?EventID=811",
-    "last_seen": "2026-11-28T23:37:52.763370"
+    "last_seen": "2026-11-29T14:09:59.903448"
+  },
+  "hiku_819": {
+    "event_id": "hiku_819",
+    "title": "Waiting List Isblomsten 2027",
+    "dates": "30.01.2027-31.01.2027",
+    "deadline": "31.12.2026",
+    "venue": "Herlev Skating Arena",
+    "price": "0 kr.",
+    "status": "Åben",
+    "spots_taken": 0,
+    "spots_max": 0,
+    "spots_available": 1,
+    "is_open": true,
+    "is_sold_out": false,
+    "is_closed": false,
+    "categories": [
+      "Waiting List Isblomsten 2027 - Click here"
+    ],
+    "registration_url": "https://hiku.dk/cms/ProfileEventEnrollment.aspx?EventID=819",
+    "participants_url": "https://hiku.dk/cms/EventShowParticipants.aspx?EventID=819",
+    "last_seen": "2026-11-29T14:09:59.903450"
   }
 }
